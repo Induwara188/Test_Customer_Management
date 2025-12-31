@@ -1,0 +1,17 @@
+// Quasar SCSS (& Sass) Variables
+// --------------------------------------------------
+
+$primary: #00f5ff; // Electric Cyan
+$secondary: #7b2cbf; // Deep Violet
+$accent: #ff00e6; // Cyber Pink
+
+$dark: #121212; // Design Standard
+$dark-page: #121212; // Design Standard
+
+$positive: #21ba45;
+$negative: #c10015;
+$info: #31ccec;
+$warning: #f2c037;
+
+// Optional: Override Typography if needed, though usually handled in app.scss or quasar.conf
+$typography-font-family: 'Inter', 'Roboto', '-apple-system', Helvetica, Arial, sans-serif !default;
